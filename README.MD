@@ -1,5 +1,7 @@
 # Android CRUD Application
 
+![Preview of android-crud-application](docs/preview.webp)
+
 ## Overview
 This repository contains an Android CRUD (Create, Read, Update, Delete) application designed to manage user data. The application allows users to perform various operations such as adding, viewing, updating, and deleting user information stored in an SQLite database.
 
